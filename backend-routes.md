@@ -12,8 +12,8 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-### `groups`
-* `GET /api/groups` - displays a group with members and expenses
-* `POST /api/groups` - creates a group
-* `PATCH /api/groups/:id` - updates a group
-* `DELETE /api/groups/:id` - removes a group
+### `expenses`
+* `GET /api/expenses` - displays all relevant expenses
+* `POST /api/expenses` - creates an expense
+* `PATCH /api/expenses/:id` - updates an expense
+* `DELETE /api/expenses/:id` - removes an expense
