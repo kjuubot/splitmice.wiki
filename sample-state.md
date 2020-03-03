@@ -42,8 +42,9 @@
         amount: 3000000.00,
         date: 2020-03-02,
         usersInvolvedIds: [1, 3]
-      },
+      }
     }
+  },
   ui: {
     loading: true/false
   },
