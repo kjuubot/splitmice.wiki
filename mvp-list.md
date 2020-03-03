@@ -11,16 +11,15 @@ SplitMice, a SplitWise clone, is a utility app that allows users to track group 
 * Users must log in to use features
 
 ### 4. Dashboard (2 days)
-* Dashboard displays the user's groups with whom they have unsettled expenses
+* Dashboard displays the user's unpaid balances
 
-### 5. Groups (2 days)
-* Users can create and join groups
-* Users can invite friends to groups that they're in
-* Users can add expenses to groups and split them amongst all group members
+### 5. Friends (2 days)
+* Users can search and add friends who are already on SplitMice
+* Users can see a list of friends on their sidebar
 
 ### 6. Expenses (2 days)
-* Expenses are split evenly among all group members
-* Expenses are reimbursed to the original payer
+* Expenses are created with an editable name and description
+* Expenses are split evenly among involved friends and reimbursed to the original payer
 
 ### 7. Settle Up (2 days)
 * Users can record cash reimbursements to the people they owe
