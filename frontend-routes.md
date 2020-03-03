@@ -17,11 +17,5 @@ The following routes, defined in `Home`, will render components between `NavBar`
 * `/signup`
     * `SessionForm`
 * `/dashboard`
-    * `UnpaidGroupIndex`
-        * `UnpaidGroupIndexItem`
-* `/groups`
-    * `GroupIndex`
-        * `GroupIndexItem`
-* `/groups/:groupId`
-    * `ExpenseIndex`
+    * `ExpensesIndex`
         * `ExpenseIndexItem`
