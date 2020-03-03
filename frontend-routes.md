@@ -19,3 +19,5 @@ The following routes, defined in `Home`, will render components between `NavBar`
 * `/dashboard`
     * `ExpensesIndex`
         * `ExpenseIndexItem`
+* `/expense/:id`
+    * `ExpenseShow`
