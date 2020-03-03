@@ -4,7 +4,7 @@ Welcome to the splitmice wiki!
 [SplitMice Live]()
 
 * [MVP List](https://github.com/kjuubot/splitmice/wiki/mvp-list)
-* [Schema](https://github.com/kjuubot/radbubble/wiki/schema)
-* [State Shape]()
-* [Frontend Routes](https://github.com/kjuubot/radbubble/wiki/frontend-routes)
-* [Backend Routes](https://github.com/kjuubot/radbubble/wiki/backend-routes)
+* [Schema](https://github.com/kjuubot/splitmice/wiki/schema)
+* [State Shape](https://github.com/kjuubot/splitmice/wiki/sample-state)
+* [Frontend Routes](https://github.com/kjuubot/splitmice/wiki/frontend-routes)
+* [Backend Routes](https://github.com/kjuubot/splitmice/wiki/backend-routes)
