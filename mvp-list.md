@@ -1,6 +1,6 @@
 # MVP List
 
-SplitMice, a SplitWise clone, is a utility app that allows users to track expenses among friends and easily pay each other back.
+SplitMice, a SplitWise clone, is a utility app that allows users to track shared expenses among friends and easily pay each other back.
 
 ### 1. Hosting on Heroku
 
