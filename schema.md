@@ -13,7 +13,7 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-## `connections`
+## `friendships`
 | **column name** | **data type** | **details** |
 |---|:-:|---|
 | `id` | integer | not null, primary key |
@@ -26,6 +26,7 @@
 * `friend_id` references `users`
 * index on `user_id`
 * index on `friend_id`
+* index on `user_id` and `friend_id`, `unique: true`
 
 ## `expenses`
 | **column name** | **data type** | **details** |
