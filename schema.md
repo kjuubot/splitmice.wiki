@@ -26,7 +26,7 @@
 * `friend_id` references `users`
 * index on `user_id`
 * index on `friend_id`
-* index on `user_id` and `friend_id`, `unique: true`
+* index on `[user_id, friend_id], unique: true`
 
 ## `expenses`
 | **column name** | **data type** | **details** |
