@@ -1,7 +1,7 @@
 Welcome to the splitmice wiki!
 
 # SplitMice Design Documents
-[SplitMice Live]()
+[SplitMice Live](https://splitmice.herokuapp.com/)
 
 * [MVP List](https://github.com/kjuubot/splitmice/wiki/mvp-list)
 * [Schema](https://github.com/kjuubot/splitmice/wiki/schema)
