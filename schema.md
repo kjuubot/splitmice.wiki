@@ -50,7 +50,7 @@
 | `amount` | float | not null, foreign key |
 | `expense_id` | integer | not null, foreign key |
 | `recipient_id` | integer | not null, foreign key |
-| `paid_status` | boolean | not null, foreign key |
+| `paid_status` | boolean | not null |
 | `created at` | datetime | not null |
 | `updated at` | datetime | not null |
 
