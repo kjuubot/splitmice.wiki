@@ -3,8 +3,8 @@
 
 <b>Splitmice is THE expense-sharing app for lovers of mice and other cute, pint-sized rodents.</b>
 
-## Key Features
-* 
+## What is it?
+
 
 ## How to Use
 Using Splitmice is as easy as 1-2-3:
@@ -24,6 +24,6 @@ Using Splitmice is as easy as 1-2-3:
 
 ## Tech
 
-Frontend: React/Redux
-Backend: Ruby on Rails
-Database: PostgreSQL
+* Frontend: React/Redux
+* Backend: Ruby on Rails
+* Database: PostgreSQL
