@@ -4,7 +4,7 @@
 <b>Splitmice is THE expense-sharing app for lovers of mice and other cute, pint-sized rodents.</b>
 
 ## What is it?
-
+Splitmice is the easiest way to track shared expenses across friends, travel buddies, roommates, and other groups of people that you split costs with. It takes care of all the calculations for you and makes keeping tabs on expenses and reimbursements simple.
 
 ## How to Use
 Using Splitmice is as easy as 1-2-3:
